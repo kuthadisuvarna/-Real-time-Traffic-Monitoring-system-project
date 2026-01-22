@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Traffic Monitoring Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>🚦 Traffic Monitoring Dashboard</h1>
+
+    <!-- Control Buttons -->
+    <div class="controls">
+        <button class="start" onclick="startMonitoring()">▶ Start Monitoring</button>
+        <button class="stop" onclick="stopMonitoring()">⏹ Stop Monitoring</button>
+        <button class="refresh" onclick="updateTraffic()">🔄 Refresh</button>
+    </div>
+
+    <!-- Dashboard Cards -->
+    <div class="dashboard">
+        <div class="card">
+            <h2>🚗 Vehicle Count</h2>
+            <p id="vehicleCount">0</p>
+        </div>
+
+        <div class="card">
+            <h2>⚡ Average Speed</h2>
+            <p id="avgSpeed">0 km/h</p>
+        </div>
+
+        <div class="card">
+            <h2>🚨 Congestion Level</h2>
+            <p id="congestion" class="low">Low</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
